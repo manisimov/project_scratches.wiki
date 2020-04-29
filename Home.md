@@ -1,9 +1,18 @@
+# AVR
+Toolchain is [here](https://blog.zakkemble.net/avr-gcc-builds/)
+
+or older [here](https://www.microchip.com/mplab/avr-support/avr-and-arm-toolchains-c-compilers)
+
+or
+
+`sudo apt-get install gcc-avr`
+
 # Cortex-M
 Toolchain is [here](https://developer.arm.com/)
 
 or
 
-`sudo apt-get install  gcc-arm-none-eabi`
+`sudo apt-get install gcc-arm-none-eabi`
 
 CMSIS packs: https://developer.arm.com/tools-and-software/embedded/cmsis/cmsis-packs
 
