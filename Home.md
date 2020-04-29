@@ -9,4 +9,5 @@ Before installing toolchain:
 
 
 SEGGER J-Link tools:
+
 `sudo dpkg -i JLink_Linux_V672_x86_64.deb`
