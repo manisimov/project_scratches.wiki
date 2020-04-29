@@ -1,9 +1,12 @@
 # RX62N
 Before installing toolchain:
+
 `sudo apt-get install libc6-i386`
+
 `sudo apt-get install lib32stdc++6`
+
 `sudo apt-get install lib32z1`
 
 
 SEGGER J-Link tools:
-`sudo dpkg -i JLink_Linux_V672_x86_64.deb 
+`sudo dpkg -i JLink_Linux_V672_x86_64.deb`
