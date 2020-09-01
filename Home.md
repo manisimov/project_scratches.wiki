@@ -16,6 +16,10 @@ or
 
 CMSIS packs: https://developer.arm.com/tools-and-software/embedded/cmsis/cmsis-packs
 
+QEMU
+    qemu-system-arm -s -S -cpu cortex-m4 -machine lm3s811evb -kernel stm32l053xx.elf 
+    gdb >>> target remote localhost:1234
+
 # RX62N
 Toolchain is [here](https://gcc-renesas.com/).
 
